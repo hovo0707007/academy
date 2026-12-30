@@ -1,0 +1,19 @@
+h1 {text-align: center}
+form {
+  text-align: center;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+body {
+    
+ display: flex;
+ height: 100vh;
+ margin: 0;
+ flex-direction: column;
+}
+.logo {
+  align-self: flex-start;
+}
