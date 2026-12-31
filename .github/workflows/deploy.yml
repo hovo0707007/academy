@@ -17,3 +17,6 @@ jobs:
           script: |
             cd ~/academy
             git pull origin main
+            cd backend
+            go build -o site main.go
+            sudo systemctl restart site
